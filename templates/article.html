@@ -160,5 +160,20 @@ gtag('config', 'G-KLQ4S0JLLN');
     <script>
     if(localStorage.getItem('cookieConsent')){document.getElementById('cookie-notice').style.display='none';}
     </script>
+
+<script>
+/* GA4 outbound affiliate click tracking (Pinterest -> pillar -> Amazon funnel) */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="amazon.co.uk"]');
+  if (!a) return;
+  var m = a.href.match(/\/dp\/([A-Z0-9]{10})/);
+  gtag('event', 'affiliate_click', {
+    product_name: (a.textContent || '').trim().slice(0, 100),
+    asin: m ? m[1] : '',
+    page_path: location.pathname,
+    link_url: a.href
+  });
+}, {capture: true});
+</script>
 </body>
 </html>
