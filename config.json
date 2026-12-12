@@ -97,1179 +97,1201 @@
   },
   "products": [
     {
-      "id": "vivo-26-desk-converter",
-      "asin": "B09VMNYMY3",
-      "name": "VIVO 26 inch Desk Converter",
-      "brand": "VIVO",
-      "price": "£129.99",
-      "categories": [
-        "standing desk converters under $200"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Height-adjustable sit-to-stand desk riser with dual monitor support and wide keyboard tray",
-      "keywords": [
-        "VIVO",
-        "desk converter",
-        "standing desk converter",
-        "VIVO 26",
-        "DESK-V000K"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71-X0lhrdVL._AC_SX679_.jpg"
-    },
-    {
-      "id": "vivo-36-desk-converter",
-      "asin": "B0CSPRQTMQ",
-      "name": "VIVO 36 inch Desk Converter",
-      "brand": "VIVO",
-      "price": "£159.99",
-      "categories": [
-        "standing desk converters under $200"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Wider height-adjustable stand-up desk riser for dual monitors, ergonomic sit-stand workstations",
-      "keywords": [
-        "VIVO 36",
-        "VIVO desk converter 36",
-        "DESK-V036KWE"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71-X0lhrdVL._AC_SX679_.jpg"
-    },
-    {
-      "id": "amazon-basics-laptop-stand",
-      "asin": "B09WNH5ZT9",
-      "name": "Amazon Basics Laptop Stand with 6-Angle Adjustment",
-      "brand": "Amazon Basics",
-      "price": "£6.97",
-      "categories": [
-        "laptop stands for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Portable laptop riser with 6-angle adjustment, fits 10-15.6 inch laptops, lightweight foldable design",
-      "keywords": [
-        "Amazon Basics laptop stand",
-        "Amazon Basics laptop",
-        "6-angle laptop stand"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/410MKNJc2UL._AC_SX679_.jpg"
-    },
-    {
-      "id": "ergear-monitor-arm",
-      "asin": "B0FQM6QB48",
-      "name": "ErGear Single Monitor Arm",
-      "brand": "ErGear",
-      "price": "£28.48",
-      "categories": [
-        "monitor arms for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Fully adjustable gas-spring monitor mount for 13-34 inch screens, tool-free VESA, 9kg capacity",
-      "keywords": [
-        "ErGear monitor arm",
-        "ErGear",
-        "monitor arm",
-        "monitor mount"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/4108YyCXzzL._AC_SX679_.jpg"
-    },
-    {
-      "id": "ninja-af101-air-fryer",
-      "asin": "B07PBBW4XF",
-      "name": "Ninja Air Fryer 3.8L AF100UK",
-      "brand": "Ninja",
-      "price": "£79.99",
+      "id": "russell-hobbs-air-fryer-4l-rapid-air-tec-pd22",
+      "asin": "B0BPD1PD22",
+      "name": "Russell Hobbs Air Fryer 4L Rapid Air Technology",
+      "brand": "Russell",
+      "price": "£59.99",
       "categories": [
         "compact air fryers for small kitchens"
       ],
       "niches": [
-        "space_saving_kitchen"
+        "air_fryers"
       ],
-      "description": "3.8-litre compact air fryer with 4-in-1 functions: air fry, roast, reheat, dehydrate, cooks 2-4 portions",
+      "description": "Russell Hobbs Air Fryer 4L Rapid Air Technology, 10 Preset Programs, Dishwasher safe 27160",
       "keywords": [
-        "Ninja AF100UK",
-        "Ninja Air Fryer",
-        "Ninja 3.8L Air Fryer",
-        "AF100UK"
+        "russell",
+        "russell hobbs air fryer 4l rapid air technology"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71g0pLc6QCL._AC_SX679_.jpg"
+      "role": "Best overall"
     },
     {
-      "id": "instant-vortex-plus-air-fryer",
-      "asin": "B09CLGXXFV",
-      "name": "Instant Vortex Digital Air Fryer 5.7L with ClearCook",
-      "brand": "Instant Pot",
-      "price": "£89.99",
+      "id": "tower-vortx-vizion-4l-digital-air-fryer-tv89",
+      "asin": "B0G6DVTV89",
+      "name": "Tower Vortx Vizion 4L Digital Air Fryer",
+      "brand": "Tower",
+      "price": "£34.99",
       "categories": [
         "compact air fryers for small kitchens"
       ],
       "niches": [
-        "space_saving_kitchen"
+        "air_fryers"
       ],
-      "description": "5.7-litre digital air fryer with ClearCook window, 6 smart programmes, 95% less oil, cooks 1.6kg chicken",
+      "description": "Tower Vortx Vizion 4L Digital Air Fryer, Black",
       "keywords": [
-        "Instant Vortex ClearCook",
-        "Instant Vortex Plus",
-        "Instant Pot air fryer",
-        "5.7L Air Fryer"
+        "tower",
+        "tower vortx vizion 4l digital air fryer"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/91qscKsq5aL._AC_SX679_.jpg"
+      "role": "Best budget"
     },
     {
-      "id": "oxo-foldaway-dish-rack",
-      "asin": "B09BVYVFZQ",
-      "name": "OXO Good Grips Aluminium Fold Flat Dish Rack",
-      "brand": "OXO",
-      "price": "£50.00",
+      "id": "cuisinart-clearview-3-8l-glass-air-fryer-1qwl",
+      "asin": "B0H5221QWL",
+      "name": "Cuisinart ClearView 3.8L Glass Air Fryer 5-in-1",
+      "brand": "Cuisinart",
+      "price": "£64.99",
+      "categories": [
+        "compact air fryers for small kitchens"
+      ],
+      "niches": [
+        "air_fryers"
+      ],
+      "description": "Cuisinart ClearView 3.8L Glass Air Fryer 5-in-1, Slide Out Basket + Lid",
+      "keywords": [
+        "cuisinart",
+        "cuisinart clearview 3.8l glass air fryer 5-in-1"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "8-pack-set-collapsible-silicone-food-con-mv72",
+      "asin": "B0CNGPMV72",
+      "name": "8 Pack Set Collapsible Silicone Food Container with Lids",
+      "brand": "8",
+      "price": "£19.98",
+      "categories": [
+        "collapsible kitchen gadgets"
+      ],
+      "niches": [
+        "collapsible_gadgets"
+      ],
+      "description": "8 Pack Set Collapsible Silicone Food Container with Lids Reusable Lunch Box Portable Outdoor Picnic Box Space Saving Sta",
+      "keywords": [
+        "8",
+        "8 pack set collapsible silicone food container with lids"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "decorwell-4-collapsible-food-storage-con-1z41",
+      "asin": "B0HSNN1Z41",
+      "name": "Decorwell 4 Collapsible Food Storage Containers",
+      "brand": "Decorwell",
+      "price": "£19.46",
+      "categories": [
+        "collapsible kitchen gadgets"
+      ],
+      "niches": [
+        "collapsible_gadgets"
+      ],
+      "description": "Decorwell 4 Collapsible Food Storage Containers, Food-Grade Silicone Set, Leakproof Food Containers for Kitchen Office C",
+      "keywords": [
+        "decorwell",
+        "decorwell 4 collapsible food storage containers"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "4-tier-stackable-storage-boxes-with-lids-wq5y",
+      "asin": "B0FNDRWQ5Y",
+      "name": "4-Tier Stackable Storage Boxes with Lids - Folding",
+      "brand": "4-Tier",
+      "price": "£24.99",
+      "categories": [
+        "collapsible kitchen gadgets"
+      ],
+      "niches": [
+        "collapsible_gadgets"
+      ],
+      "description": "4-Tier Stackable Storage Boxes with Lids - Folding Plastic Storage Bins Unit on Wheels with Brakes, Clear Multi-Tier Org",
+      "keywords": [
+        "4-tier",
+        "4-tier stackable storage boxes with lids - folding"
+      ],
+      "role": "Best for tight spaces"
+    },
+    {
+      "id": "food-storage-containers-16pcs-8-containe-k4hz",
+      "asin": "B0D5RGK4HZ",
+      "name": "Food Storage Containers 16PCS (8 Container + 8 Lids) Leak",
+      "brand": "Food",
+      "price": "£12.99",
+      "categories": [
+        "stackable kitchen containers"
+      ],
+      "niches": [
+        "stackable_containers"
+      ],
+      "description": "Food Storage Containers 16PCS (8 Container + 8 Lids) Leak Proof Airtight Plastic Food Containers with Lids Pantry &amp;",
+      "keywords": [
+        "food",
+        "food storage containers 16pcs (8 container + 8 lids) leak"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "sistema-klip-it-plus-leakproof-food-stor-fm3g",
+      "asin": "B08PNQFM3G",
+      "name": "Sistema Klip It Plus Leakproof Food Storage Containers",
+      "brand": "Sistema",
+      "price": "£9.99",
+      "categories": [
+        "stackable kitchen containers"
+      ],
+      "niches": [
+        "stackable_containers"
+      ],
+      "description": "Sistema Klip It Plus Leakproof Food Storage Containers, 2.2L, Airtight, Stackable",
+      "keywords": [
+        "sistema",
+        "sistema klip it plus leakproof food storage containers"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "tower-good-food-in-partnership-4-piece-f-png5",
+      "asin": "B0DNG2PNG5",
+      "name": "Tower Good Food in Partnership 4 Piece Food Storage Set",
+      "brand": "Tower",
+      "price": "£34.99",
+      "categories": [
+        "stackable kitchen containers"
+      ],
+      "niches": [
+        "stackable_containers"
+      ],
+      "description": "Tower Good Food in Partnership 4 Piece Food Storage Set, Transparent",
+      "keywords": [
+        "tower",
+        "tower good food in partnership 4 piece food storage set"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "rockingham-forge-upright-matt-black-univ-v17w",
+      "asin": "B01MYWV17W",
+      "name": "Rockingham Forge Upright Matt Black Universal Knife Block",
+      "brand": "Rockingham",
+      "price": "£18.72",
+      "categories": [
+        "magnetic knife racks for small kitchens"
+      ],
+      "niches": [
+        "knife_racks"
+      ],
+      "description": "Rockingham Forge Upright Matt Black Universal Knife Block, 20 Slots for Knives up to 20cm Blade Length",
+      "keywords": [
+        "rockingham",
+        "rockingham forge upright matt black universal knife block"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "kitchencraft-magnetic-knife-holder-for-w-x4rm",
+      "asin": "B0001IX4RM",
+      "name": "KitchenCraft Magnetic Knife Holder for Wall",
+      "brand": "KitchenCraft",
+      "price": "£6.99",
+      "categories": [
+        "magnetic knife racks for small kitchens"
+      ],
+      "niches": [
+        "knife_racks"
+      ],
+      "description": "KitchenCraft Magnetic Knife Holder for Wall, Plastic, 33 cm, Grey",
+      "keywords": [
+        "kitchencraft",
+        "kitchencraft magnetic knife holder for wall"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "hoshanho-magnetic-knife-block-hbhk",
+      "asin": "B0CQCLHBHK",
+      "name": "HOSHANHO Magnetic Knife Block",
+      "brand": "HOSHANHO",
+      "price": "£40.35",
+      "categories": [
+        "magnetic knife racks for small kitchens"
+      ],
+      "niches": [
+        "knife_racks"
+      ],
+      "description": "HOSHANHO Magnetic Knife Block, Thickened Acacia Wood Kitchen Knife Holder",
+      "keywords": [
+        "hoshanho",
+        "hoshanho magnetic knife block"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "sigg-drying-rack-elara-desert-sage-bottl-wv4x",
+      "asin": "B0H6G1WV4X",
+      "name": "Sigg - Drying Rack Elara Desert Sage - Bottle Drip Rack -",
+      "brand": "Sigg",
+      "price": "£16.01",
       "categories": [
         "small dish drainers for small kitchens"
       ],
       "niches": [
-        "space_saving_kitchen"
+        "dish_drainers"
       ],
-      "description": "Rustproof aluminium fold-flat dish drying rack with two-layer design, raised ridges, space-saving",
+      "description": "Sigg - Drying Rack Elara Desert Sage - Bottle Drip Rack - Dish Drainer - Compact &amp; Hygienic - Non-Slip - Scratch-Fre",
       "keywords": [
-        "OXO dish rack",
-        "OXO fold flat",
-        "foldable dish rack",
-        "OXO Good Grips"
+        "sigg",
+        "sigg - drying rack elara desert sage - bottle drip rack -"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/419InInqSmL._AC_SX679_.jpg"
+      "role": "Best overall"
     },
     {
-      "id": "simple-houseware-door-organizer",
-      "asin": "B07CG2R9ST",
-      "name": "Simple Houseware 24-Pocket Over Door Organizer",
-      "brand": "Simple Houseware",
-      "price": "£17.99",
+      "id": "anika-kitchen-dish-drainer-drying-rack-r-279m",
+      "asin": "B07VPR279M",
+      "name": "Anika Kitchen Dish Drainer & Drying Rack/Removable Drip",
+      "brand": "Anika",
+      "price": "£11.49",
       "categories": [
-        "over the door organizers"
+        "small dish drainers for small kitchens"
       ],
       "niches": [
-        "apartment_organization"
+        "dish_drainers"
       ],
-      "description": "24 clear pocket hanging organizer for shoes, pantry items, or bathroom supplies",
+      "description": "Anika Kitchen Dish Drainer &amp; Drying Rack/Removable Drip Tray &amp; Cutlery Holder/Large Capacity for Kitchen Counter",
       "keywords": [
-        "Simple Houseware",
-        "over the door organizer",
-        "hanging shoe organizer",
-        "24 pocket organizer"
+        "anika",
+        "anika kitchen dish drainer & drying rack/removable drip"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/412I7oAeomL._AC_SX679_.jpg"
+      "role": "Best budget"
     },
     {
-      "id": "songmics-storage-ottoman",
-      "asin": "B07JQ22YYS",
-      "name": "SONGMICS 30 inch Folding Storage Ottoman Bench",
-      "brand": "SONGMICS",
-      "price": "£39.99",
-      "categories": [
-        "storage ottomans and benches"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "30-inch folding storage ottoman bench with 660 lbs capacity, perfect for small entryways",
-      "keywords": [
-        "SONGMICS storage ottoman",
-        "SONGMICS bench",
-        "storage ottoman bench",
-        "folding storage bench"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/91HYQlxc7EL._AC_SX679_.jpg"
-    },
-    {
-      "id": "punemi-under-bed-storage",
-      "asin": "B0B3J2KTZ6",
-      "name": "punemi Under Bed Storage Containers (2-Pack)",
-      "brand": "punemi",
-      "price": "£25.99",
-      "categories": [
-        "under bed storage solutions"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Low profile underbed storage bins with handles, 31x15.7x6 inches each, set of 2",
-      "keywords": [
-        "under bed storage",
-        "underbed containers",
-        "punemi under bed",
-        "storage containers"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/913M1EDcV2L._AC_SX679_.jpg"
-    },
-    {
-      "id": "storageLAB-under-bed",
-      "asin": "B08LPQLZTN",
-      "name": "storageLAB Under Bed Storage Containers",
-      "brand": "storageLAB",
-      "price": "£29.99",
-      "categories": [
-        "under bed storage solutions"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Low profile underbed organizers with sturdy handles, dual zippers, and clear windows",
-      "keywords": [
-        "storageLAB",
-        "under bed storage container",
-        "low profile storage"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/91eWcdGfG0L._AC_SX679_.jpg"
-    },
-    {
-      "id": "songmics-43-storage-bench",
-      "asin": "B0B67WMWS1",
-      "name": "SONGMICS 43 inch Storage Ottoman Bench",
-      "brand": "SONGMICS",
-      "price": "£55.99",
-      "categories": [
-        "storage ottomans and benches"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Large storage bench for living room or bedroom, 660 lbs capacity, upholstered seat",
-      "keywords": [
-        "SONGMICS storage bench",
-        "SONGMICS 43",
-        "storage bench",
-        "ottomans with storage"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41+33mhJ6cL._AC_SX679_.jpg"
-    },
-    {
-      "id": "kitsure-dish-rack",
-      "asin": "B0B71HQ98T",
-      "name": "Kitsure Dish Drying Rack",
-      "brand": "Kitsure",
+      "id": "amig-kaplya-foldable-dish-rack-41-5-x-33-cczr",
+      "asin": "B0DK8TCCZR",
+      "name": "Amig - Kaplya Foldable Dish Rack - 41.5 x 33.2 x 33.8 cm",
+      "brand": "Amig",
       "price": "£22.99",
       "categories": [
         "small dish drainers for small kitchens"
       ],
       "niches": [
-        "space_saving_kitchen"
+        "dish_drainers"
       ],
-      "description": "Stainless steel dish drying rack with cutlery holder for small kitchen counters",
+      "description": "Amig - Kaplya Foldable Dish Rack - 41.5 x 33.2 x 33.8 cm - Steel and Plastic - Colour White - Compact Dish Rack with Dri",
       "keywords": [
-        "Kitsure dish rack",
-        "dish drying rack",
-        "kitchen drying rack"
+        "amig",
+        "amig - kaplya foldable dish rack - 41.5 x 33.2 x 33.8 cm"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41D+AgqAC7L._AC_SX679_.jpg"
+      "role": "Best upgrade"
     },
     {
-      "id": "amazon-basics-ergonomic-chair",
-      "asin": "B016ID34BO",
-      "name": "Amazon Basics Ergonomic High-Back Office Chair",
-      "brand": "Amazon Basics",
+      "id": "rottogoon-plastic-chopping-board-set-wit-514z",
+      "asin": "B0FCMB514Z",
+      "name": "ROTTOGOON Plastic Chopping Board Set with Juice Groove",
+      "brand": "ROTTOGOON",
+      "price": "£10.99",
+      "categories": [
+        "over the sink cutting boards"
+      ],
+      "niches": [
+        "over_sink_boards"
+      ],
+      "description": "ROTTOGOON Plastic Chopping Board Set with Juice Groove for Kitchens, Black",
+      "keywords": [
+        "rottogoon",
+        "rottogoon plastic chopping board set with juice groove"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "judge-kitchen-granite-effect-cutting-boa-ng65",
+      "asin": "B07JBSNG65",
+      "name": "Judge Kitchen Granite Effect Cutting Board TC395",
+      "brand": "Judge",
+      "price": "£6.00",
+      "categories": [
+        "over the sink cutting boards"
+      ],
+      "niches": [
+        "over_sink_boards"
+      ],
+      "description": "Judge Kitchen Granite Effect Cutting Board TC395 Dishwasher Safe Plastic Kitchen Chopping Board with Handle and Juice Gr",
+      "keywords": [
+        "judge",
+        "judge kitchen granite effect cutting board tc395"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "bamotto-craftbamboo-18-9x22-inch-extra-l-hd1f",
+      "asin": "B0FT1HHD1F",
+      "name": "BAMOTTO CRAFTBAMBOO 18.9x22 Inch Extra Large Bamboo",
+      "brand": "BAMOTTO",
+      "price": "£65.44",
+      "categories": [
+        "over the sink cutting boards"
+      ],
+      "niches": [
+        "over_sink_boards"
+      ],
+      "description": "BAMOTTO CRAFTBAMBOO 18.9x22 Inch Extra Large Bamboo Cutting Board Over Sink, Non-Slip Detachable Lip, Reversible Juice",
+      "keywords": [
+        "bamotto",
+        "bamotto craftbamboo 18.9x22 inch extra large bamboo"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "vasagle-electric-standing-desk-xsyv",
+      "asin": "B0CVVSXSYV",
+      "name": "VASAGLE Electric Standing Desk",
+      "brand": "VASAGLE",
+      "price": "£69.29",
+      "categories": [
+        "standing desk converters under £200"
+      ],
+      "niches": [
+        "desk_converters"
+      ],
+      "description": "VASAGLE Electric Standing Desk, Height Adjustable, 120 x 60 cm, 4 Presets",
+      "keywords": [
+        "vasagle",
+        "vasagle electric standing desk"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "standing-desk-black-adjustable-converter-x944",
+      "asin": "B0HD6YX944",
+      "name": "Standing Desk Black Adjustable Converter Keyboard Riser",
+      "brand": "Standing",
+      "price": "£46.90",
+      "categories": [
+        "standing desk converters under £200"
+      ],
+      "niches": [
+        "desk_converters"
+      ],
+      "description": "Standing Desk Black Adjustable Converter Keyboard Riser 23.6 Inch",
+      "keywords": [
+        "standing",
+        "standing desk black adjustable converter keyboard riser"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "duronic-dm05d1-bk-sit-stand-desk-convert-gvv1",
+      "asin": "B06VYBGVV1",
+      "name": "Duronic DM05D1 BK Sit Stand Desk Converter",
+      "brand": "Duronic",
+      "price": "£139.99",
+      "categories": [
+        "standing desk converters under £200"
+      ],
+      "niches": [
+        "desk_converters"
+      ],
+      "description": "Duronic DM05D1 BK Sit Stand Desk Converter, Height Adjustable Riser, Black",
+      "keywords": [
+        "duronic",
+        "duronic dm05d1 bk sit stand desk converter"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "yonisee-office-chair-pcqp",
+      "asin": "B0GCJQPCQP",
+      "name": "YONISEE Office Chair",
+      "brand": "YONISEE",
       "price": "£99.99",
       "categories": [
-        "ergonomic office chairs under $150"
+        "ergonomic office chairs under £150"
       ],
       "niches": [
-        "budget_home_office"
+        "office_chairs"
       ],
-      "description": "Breathable mesh high-back office chair with 360° swivel, flip-up armrests, and lumbar support",
+      "description": "YONISEE Office Chair, Ergonomic Desk Chair -Dual Backrest Design with 2D Lumbar Support &amp; Adjustable Headrest. Swive",
       "keywords": [
-        "Amazon Basics office chair",
-        "ergonomic office chair",
-        "mesh office chair",
-        "Amazon Basics chair"
+        "yonisee",
+        "yonisee office chair"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/419MvhCTgpL._AC_SX679_.jpg"
+      "role": "Best overall"
     },
     {
-      "id": "amazon-basics-mid-back-chair",
-      "asin": "B00IIFW2L4",
-      "name": "Amazon Basics Mid-Back Mesh Office Chair",
-      "brand": "Amazon Basics",
-      "price": "£89.99",
+      "id": "yaheetech-ergonomic-office-chair-t92t",
+      "asin": "B08Y87T92T",
+      "name": "Yaheetech Ergonomic Office Chair",
+      "brand": "Yaheetech",
+      "price": "£39.99",
       "categories": [
-        "ergonomic office chairs under $150"
+        "ergonomic office chairs under £150"
       ],
       "niches": [
-        "budget_home_office"
+        "office_chairs"
       ],
-      "description": "Mid-back mesh task chair with adjustable height, pneumatic lift, and smooth-rolling casters",
+      "description": "Yaheetech Ergonomic Office Chair, Swivel Mesh Computer Chair, Black",
       "keywords": [
-        "Amazon Basics mid-back",
-        "mid-back mesh chair",
-        "office task chair"
+        "yaheetech",
+        "yaheetech ergonomic office chair"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/91vH3ZqS2sL._AC_SX679_.jpg"
+      "role": "Best budget"
     },
     {
-      "id": "lamicall-laptop-stand",
-      "asin": "B08M94BTYC",
-      "name": "Lamicall Adjustable Laptop Stand",
-      "brand": "Lamicall",
-      "price": "£25.99",
+      "id": "yonisee-ergonomic-office-chair-adjustabl-tmgn",
+      "asin": "B093ZTTMGN",
+      "name": "YONISEE Ergonomic Office Chair - Adjustable Armrest",
+      "brand": "YONISEE",
+      "price": "£142.99",
+      "categories": [
+        "ergonomic office chairs under £150"
+      ],
+      "niches": [
+        "office_chairs"
+      ],
+      "description": "YONISEE Ergonomic Office Chair - Adjustable Armrest, Lumbar Support, High-density Sponge Cushion, Silent Wheels",
+      "keywords": [
+        "yonisee",
+        "yonisee ergonomic office chair - adjustable armrest"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "duronic-monitor-arm-single-dm351x1-nccu",
+      "asin": "B00HYWNCCU",
+      "name": "Duronic Monitor Arm Single DM351X1",
+      "brand": "Duronic",
+      "price": "£19.99",
+      "categories": [
+        "monitor arms for small desks"
+      ],
+      "niches": [
+        "monitor_arms"
+      ],
+      "description": "Duronic Monitor Arm Single DM351X1, Single Arm Stand for One 13-27” PC Screen, Stand with VESA 75 100, Desk Mount with 1",
+      "keywords": [
+        "duronic",
+        "duronic monitor arm single dm351x1"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "fellowes-everyday-adjustable-single-moni-nyzb",
+      "asin": "B0F9B1NYZB",
+      "name": "Fellowes Everyday Adjustable Single Monitor Arm",
+      "brand": "Fellowes",
+      "price": "£14.26",
+      "categories": [
+        "monitor arms for small desks"
+      ],
+      "niches": [
+        "monitor_arms"
+      ],
+      "description": "Fellowes Everyday Adjustable Single Monitor Arm – Supports screens up to 32&#34; weighing 9kg, Tilt, Swivel, Rotate",
+      "keywords": [
+        "fellowes",
+        "fellowes everyday adjustable single monitor arm"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "grifema-gb2003w-1-single-monitor-arm-13--r27q",
+      "asin": "B0F93WR27Q",
+      "name": "GRIFEMA GB2003W-1 Single Monitor Arm 13\"-32\" Gas Spring",
+      "brand": "GRIFEMA",
+      "price": "£28.99",
+      "categories": [
+        "monitor arms for small desks"
+      ],
+      "niches": [
+        "monitor_arms"
+      ],
+      "description": "GRIFEMA GB2003W-1 Single Monitor Arm 13&#34;-32&#34; Gas Spring Desk Mount White",
+      "keywords": [
+        "grifema",
+        "grifema gb2003w-1 single monitor arm 13\"-32\" gas spring"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "soundance-aluminum-laptop-stand-for-desk-dt3b",
+      "asin": "B07D74DT3B",
+      "name": "SOUNDANCE Aluminum Laptop Stand for Desk Compatible with",
+      "brand": "SOUNDANCE",
+      "price": "£23.99",
       "categories": [
         "laptop stands for small desks"
       ],
       "niches": [
-        "budget_home_office"
+        "laptop_stands"
       ],
-      "description": "Aluminum adjustable laptop riser with ergonomic height and angle adjustment, fits 10-17.3 inch laptops",
+      "description": "SOUNDANCE Aluminum Laptop Stand for Desk Compatible with Mac MacBook Pro Air Apple Notebook, Portable Holder Ergonomic E",
       "keywords": [
-        "Lamicall",
-        "laptop stand",
-        "laptop riser",
-        "adjustable laptop"
+        "soundance",
+        "soundance aluminum laptop stand for desk compatible with"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41+pfVUhqUL._AC_SX679_.jpg"
+      "role": "Best overall"
     },
     {
-      "id": "crock-pot-1.8l-slow-cooker",
+      "id": "roe-tenpo-laptop-stand-for-desk-qddp",
+      "asin": "B0F5HVQDDP",
+      "name": "Roe Tenpo Laptop Stand For Desk",
+      "brand": "Roe",
+      "price": "£3.99",
+      "categories": [
+        "laptop stands for small desks"
+      ],
+      "niches": [
+        "laptop_stands"
+      ],
+      "description": "Roe Tenpo Laptop Stand For Desk, 6 Levels Height Adjustable Laptop Riser For Desk, Foldable &amp; Portable, Compatible w",
+      "keywords": [
+        "roe",
+        "roe tenpo laptop stand for desk"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "nulaxy-ergonomic-laptop-stand-for-desk-63sd",
+      "asin": "B07P6X63SD",
+      "name": "Nulaxy Ergonomic Laptop Stand for Desk",
+      "brand": "Nulaxy",
+      "price": "£36.23",
+      "categories": [
+        "laptop stands for small desks"
+      ],
+      "niches": [
+        "laptop_stands"
+      ],
+      "description": "Nulaxy Ergonomic Laptop Stand for Desk, Full Aluminum Detachable Riser",
+      "keywords": [
+        "nulaxy",
+        "nulaxy ergonomic laptop stand for desk"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "kd-essentials-srhs",
+      "asin": "B0C1CTSRHS",
+      "name": "KD Essentials",
+      "brand": "KD",
+      "price": "£17.23",
+      "categories": [
+        "cable management for small desks"
+      ],
+      "niches": [
+        "cable_management"
+      ],
+      "description": "KD Essentials – Cable management under desk, white",
+      "keywords": [
+        "kd",
+        "kd essentials"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "no-drill-cable-management-under-desk-69yp",
+      "asin": "B09HV769YP",
+      "name": "No drill cable management under desk",
+      "brand": "No",
+      "price": "£8.22",
+      "categories": [
+        "cable management for small desks"
+      ],
+      "niches": [
+        "cable_management"
+      ],
+      "description": "No drill cable management under desk – cable holder/cable tray, screw-free mounting for easy cable management (size M fo",
+      "keywords": [
+        "no",
+        "no drill cable management under desk"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "cable-management-under-desk-with-individ-r2fz",
+      "asin": "B09W9LR2FZ",
+      "name": "Cable management under desk with individual 4-in-1",
+      "brand": "Cable",
+      "price": "£18.39",
+      "categories": [
+        "cable management for small desks"
+      ],
+      "niches": [
+        "cable_management"
+      ],
+      "description": "Cable management under desk with individual 4-in-1 desk/wall mounting system – cable holder/cable tray (2× set size L",
+      "keywords": [
+        "cable",
+        "cable management under desk with individual 4-in-1"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "led-desk-lamp-eye-caring-table-lamp-for--9ch6",
+      "asin": "B0H5JT9CH6",
+      "name": "LED Desk Lamp, Eye-Caring Table Lamp for Reading & Home",
+      "brand": "LED",
+      "price": "£19.99",
+      "categories": [
+        "compact desk lamps"
+      ],
+      "niches": [
+        "desk_lamps"
+      ],
+      "description": "LED Desk Lamp, Eye-Caring Table Lamp for Reading &amp; Home Office",
+      "keywords": [
+        "led",
+        "led desk lamp, eye-caring table lamp for reading & home"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "briloner-wireless-led-table-lamp-with-4--zllk",
+      "asin": "B0DX2DZLLK",
+      "name": "BRILONER - Wireless LED Table lamp with 4-Level Touch",
+      "brand": "BRILONER",
+      "price": "£10.60",
+      "categories": [
+        "compact desk lamps"
+      ],
+      "niches": [
+        "desk_lamps"
+      ],
+      "description": "BRILONER - Wireless LED Table lamp with 4-Level Touch Control, Filament Design, Warm White Light, USB-C Charging",
+      "keywords": [
+        "briloner",
+        "briloner - wireless led table lamp with 4-level touch"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "daylight-slimline-4-led-table-lamp-rydy",
+      "asin": "B0DK7QRYDY",
+      "name": "Daylight Slimline 4 LED Table Lamp",
+      "brand": "Daylight",
+      "price": "£121.49",
+      "categories": [
+        "compact desk lamps"
+      ],
+      "niches": [
+        "desk_lamps"
+      ],
+      "description": "Daylight Slimline 4 LED Table Lamp – 6000K, 3200 Lux, 4 Brightness Levels, USB-C Charging Port",
+      "keywords": [
+        "daylight",
+        "daylight slimline 4 led table lamp"
+      ],
+      "role": "Best for tight spaces"
+    },
+    {
+      "id": "duronic-keyboard-drawers-and-platform-dk-9q2f",
+      "asin": "B08JVP9Q2F",
+      "name": "Duronic Keyboard Drawers and Platform DKTPX2",
+      "brand": "Duronic",
+      "price": "£42.99",
+      "categories": [
+        "under desk keyboard trays"
+      ],
+      "niches": [
+        "keyboard_trays"
+      ],
+      "description": "Duronic Keyboard Drawers and Platform DKTPX2, Under Desk Drawer for Keyboard and Mouse, Ergonomic Solution, Slide-Out",
+      "keywords": [
+        "duronic",
+        "duronic keyboard drawers and platform dktpx2"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "vivo-extra-long-keyboard-tray-under-desk-7tmn",
+      "asin": "B0C1LB7TMN",
+      "name": "VIVO Extra Long Keyboard Tray Under Desk Pull Out with",
+      "brand": "VIVO",
+      "price": "£33.24",
+      "categories": [
+        "under desk keyboard trays"
+      ],
+      "niches": [
+        "keyboard_trays"
+      ],
+      "description": "VIVO Extra Long Keyboard Tray Under Desk Pull Out with Extra Sturdy C Clamp Mount System, 86cm (102cm Including Clamps)",
+      "keywords": [
+        "vivo",
+        "vivo extra long keyboard tray under desk pull out with"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "vivo-adjustable-computer-keyboard-and-mo-1z4r",
+      "asin": "B07QZ51Z4R",
+      "name": "VIVO Adjustable Computer Keyboard and Mouse Platform Tray",
+      "brand": "VIVO",
+      "price": "£59.99",
+      "categories": [
+        "under desk keyboard trays"
+      ],
+      "niches": [
+        "keyboard_trays"
+      ],
+      "description": "VIVO Adjustable Computer Keyboard and Mouse Platform Tray Ergonomic Under Table Desk Mount Drawer Underdesk Shelf, White",
+      "keywords": [
+        "vivo",
+        "vivo adjustable computer keyboard and mouse platform tray"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "songmics-portable-clothes-wardrobe-xg35",
+      "asin": "B0D5Y1XG35",
+      "name": "SONGMICS Portable Clothes Wardrobe",
+      "brand": "SONGMICS",
+      "price": "£56.94",
+      "categories": [
+        "closet organizers for small closets"
+      ],
+      "niches": [
+        "closet_organisers"
+      ],
+      "description": "SONGMICS Portable Clothes Wardrobe, Foldable Closet, Clothes Rack Freestanding, Closet Organiser",
+      "keywords": [
+        "songmics",
+        "songmics portable clothes wardrobe"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "keplin-30-pack-5-in-1-clothes-hangers-zs4q",
+      "asin": "B099WWZS4Q",
+      "name": "KEPLIN 30 Pack 5-in-1 Clothes Hangers",
+      "brand": "KEPLIN",
+      "price": "£4.98",
+      "categories": [
+        "closet organizers for small closets"
+      ],
+      "niches": [
+        "closet_organisers"
+      ],
+      "description": "KEPLIN 30 Pack 5-in-1 Clothes Hangers – Adult Plastic Coat Hangers for Wardrobe – Space Saving Storage Organiser Hangers",
+      "keywords": [
+        "keplin",
+        "keplin 30 pack 5-in-1 clothes hangers"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "readyspace-plastic-containers-for-organi-vxfd",
+      "asin": "B0CBQQVXFD",
+      "name": "ReadySpace Plastic Containers for Organizing and Storage",
+      "brand": "ReadySpace",
+      "price": "£58.87",
+      "categories": [
+        "closet organizers for small closets"
+      ],
+      "niches": [
+        "closet_organisers"
+      ],
+      "description": "ReadySpace Plastic Containers for Organizing and Storage Bins for Closet, Kitchen, Office, or Pantry Organization",
+      "keywords": [
+        "readyspace",
+        "readyspace plastic containers for organizing and storage"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "bankers-box-4x-10l-plastic-storage-boxes-9sb8",
+      "asin": "B0825K9SB8",
+      "name": "BANKERS BOX 4x 10L Plastic Storage Boxes with Lids.",
+      "brand": "BANKERS",
+      "price": "£37.99",
+      "categories": [
+        "under bed storage solutions"
+      ],
+      "niches": [
+        "under_bed_storage"
+      ],
+      "description": "BANKERS BOX 4x 10L Plastic Storage Boxes with Lids. ProStore Super Strong Stackable Plastic Storage Boxes (14 x 34 x 21",
+      "keywords": [
+        "bankers",
+        "bankers box 4x 10l plastic storage boxes with lids."
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "delka-90l-foldable-storage-bags-with-lid-xmtw",
+      "asin": "B09CQ6XMTW",
+      "name": "delka 90L Foldable Storage Bags with Lids",
+      "brand": "delka",
+      "price": "£7.39",
+      "categories": [
+        "under bed storage solutions"
+      ],
+      "niches": [
+        "under_bed_storage"
+      ],
+      "description": "delka 90L Foldable Storage Bags with Lids, Large Capacity Clothes Organisers with Reinforced Handles and Clear Window",
+      "keywords": [
+        "delka",
+        "delka 90l foldable storage bags with lids"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "cetomo-35l-6-storage-boxes-zvhy",
+      "asin": "B0BNVJZVHY",
+      "name": "Cetomo 35L*6 Storage Boxes",
+      "brand": "Cetomo",
+      "price": "£62.99",
+      "categories": [
+        "under bed storage solutions"
+      ],
+      "niches": [
+        "under_bed_storage"
+      ],
+      "description": "Cetomo 35L*6 Storage Boxes, Carry Plastic Storage Box with Lids, Organizing Container with Handle and Secure Latches",
+      "keywords": [
+        "cetomo",
+        "cetomo 35l*6 storage boxes"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "homelux-theory-1-pc-heavy-duty-over-the--62v9",
+      "asin": "B0C5N662V9",
+      "name": "HOMELUX THEORY 1 PC Heavy Duty Over the Door Organizer",
+      "brand": "HOMELUX",
+      "price": "£24.10",
+      "categories": [
+        "over the door organizers"
+      ],
+      "niches": [
+        "over_door_organisers"
+      ],
+      "description": "HOMELUX THEORY 1 PC Heavy Duty Over the Door Organizer 55x14x6.7, 6 Large Front &amp; 12 Side Pockets, Hanging Storage C",
+      "keywords": [
+        "homelux",
+        "homelux theory 1 pc heavy duty over the door organizer"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "aselected-30-large-reversible-hanging-sh-nnwv",
+      "asin": "B0DCZLNNWV",
+      "name": "ASelected 30 Large Reversible Hanging Shoe Storage",
+      "brand": "ASelected",
+      "price": "£6.29",
+      "categories": [
+        "over the door organizers"
+      ],
+      "niches": [
+        "over_door_organisers"
+      ],
+      "description": "ASelected 30 Large Reversible Hanging Shoe Storage, Hanging Organiser Over the Door Shoe Racks, Mesh Pockets Storage Han",
+      "keywords": [
+        "aselected",
+        "aselected 30 large reversible hanging shoe storage"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "relaxdays-hanging-storage-for-bathroom-h-9lxc",
+      "asin": "B073RN9LXC",
+      "name": "Relaxdays Hanging Storage for Bathroom & Hallway",
+      "brand": "Relaxdays",
+      "price": "£28.90",
+      "categories": [
+        "over the door organizers"
+      ],
+      "niches": [
+        "over_door_organisers"
+      ],
+      "description": "Relaxdays Hanging Storage for Bathroom &amp; Hallway, 3 Compartments Door Organiser 94 x 33 x 12 cm, Bamboo &amp; Fabric",
+      "keywords": [
+        "relaxdays",
+        "relaxdays hanging storage for bathroom & hallway"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "homme-concept-floating-shelves-set-of-3--f2bn",
+      "asin": "B09P33F2BN",
+      "name": "Homme Concept - Floating Shelves Set of 3 - U Shaped",
+      "brand": "Homme",
+      "price": "£29.99",
+      "categories": [
+        "wall mounted shelves for apartments"
+      ],
+      "niches": [
+        "floating_shelves"
+      ],
+      "description": "Homme Concept - Floating Shelves Set of 3 - U Shaped Composite Wood Wall Mounted Display Shelf for Bedroom, Living Room",
+      "keywords": [
+        "homme",
+        "homme concept - floating shelves set of 3 - u shaped"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "vasagle-floating-shelves-with-guard-rail-7trf",
+      "asin": "B09GFN7TRF",
+      "name": "VASAGLE Floating Shelves with Guard Rails",
+      "brand": "VASAGLE",
+      "price": "£11.98",
+      "categories": [
+        "wall mounted shelves for apartments"
+      ],
+      "niches": [
+        "floating_shelves"
+      ],
+      "description": "VASAGLE Floating Shelves with Guard Rails, Spice Racks, Set of 2, 40 cm",
+      "keywords": [
+        "vasagle",
+        "vasagle floating shelves with guard rails"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "harbour-housewares-modern-floating-wall--w2x4",
+      "asin": "B0D8WFW2X4",
+      "name": "Harbour Housewares Modern Floating Wall Shelves - 80cm -",
+      "brand": "Harbour",
+      "price": "£35.99",
+      "categories": [
+        "wall mounted shelves for apartments"
+      ],
+      "niches": [
+        "floating_shelves"
+      ],
+      "description": "Harbour Housewares Modern Floating Wall Shelves - 80cm - White - Pack of 3 - Photo Gallery Bookshelf Wall Shelf for Livi",
+      "keywords": [
+        "harbour",
+        "harbour housewares modern floating wall shelves - 80cm -"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "vida-designs-folding-fabric-storage-otto-5lkm",
+      "asin": "B0HNP65LKM",
+      "name": "VIDA DESIGNS Folding Fabric Storage Ottoman",
+      "brand": "VIDA",
+      "price": "£24.00",
+      "categories": [
+        "storage ottomans and benches"
+      ],
+      "niches": [
+        "ottomans"
+      ],
+      "description": "VIDA DESIGNS Folding Fabric Storage Ottoman, Black, Medium",
+      "keywords": [
+        "vida",
+        "vida designs folding fabric storage ottoman"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "songmics-38-cm-storage-ottoman-dhg2",
+      "asin": "B0CMWCDHG2",
+      "name": "SONGMICS 38 cm Storage Ottoman",
+      "brand": "SONGMICS",
+      "price": "£15.29",
+      "categories": [
+        "storage ottomans and benches"
+      ],
+      "niches": [
+        "ottomans"
+      ],
+      "description": "SONGMICS 38 cm Storage Ottoman, Folding Storage Bench with Lid, Cube Footstool, Synthetic Leather",
+      "keywords": [
+        "songmics",
+        "songmics 38 cm storage ottoman"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "clevich-133cm-velvet-storage-ottoman-ben-lrm7",
+      "asin": "B0FKNCLRM7",
+      "name": "Clevich 133cm Velvet Storage Ottoman Bench",
+      "brand": "Clevich",
+      "price": "£109.99",
+      "categories": [
+        "storage ottomans and benches"
+      ],
+      "niches": [
+        "ottomans"
+      ],
+      "description": "Clevich 133cm Velvet Storage Ottoman Bench, 168KG Load Capacity, Light Cream",
+      "keywords": [
+        "clevich",
+        "clevich 133cm velvet storage ottoman bench"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "amazon-basics-storage-bags-for-clothes-ph4n",
+      "asin": "B07RSCPH4N",
+      "name": "Amazon Basics Storage Bags for Clothes",
+      "brand": "Amazon",
+      "price": "£10.76",
+      "categories": [
+        "vacuum storage bags for bedding"
+      ],
+      "niches": [
+        "vacuum_bags"
+      ],
+      "description": "Amazon Basics Storage Bags for Clothes, Vacuum Compression with Hand Pump, Large, 5-Pack",
+      "keywords": [
+        "amazon",
+        "amazon basics storage bags for clothes"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "1above-jumbo-vacuum-compression-storage--r1wh",
+      "asin": "B092WZR1WH",
+      "name": "1ABOVE Jumbo Vacuum Compression Storage Bags with Double",
+      "brand": "1ABOVE",
+      "price": "£6.99",
+      "categories": [
+        "vacuum storage bags for bedding"
+      ],
+      "niches": [
+        "vacuum_bags"
+      ],
+      "description": "1ABOVE Jumbo Vacuum Compression Storage Bags with Double Zip, 6 Pack",
+      "keywords": [
+        "1above",
+        "1above jumbo vacuum compression storage bags with double"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "innsky-12-pack-vacuum-storage-bags-with--pbj6",
+      "asin": "B0G8GFPBJ6",
+      "name": "Innsky 12-Pack Vacuum Storage Bags with Rechargeable Pump",
+      "brand": "Innsky",
+      "price": "£19.73",
+      "categories": [
+        "vacuum storage bags for bedding"
+      ],
+      "niches": [
+        "vacuum_bags"
+      ],
+      "description": "Innsky 12-Pack Vacuum Storage Bags with Rechargeable Pump, 3 Sizes",
+      "keywords": [
+        "innsky",
+        "innsky 12-pack vacuum storage bags with rechargeable pump"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "furinno-turn-n-tube-corner-shelf-qh9b",
+      "asin": "B07H2WQH9B",
+      "name": "Furinno TURN-N-TUBE Corner Shelf",
+      "brand": "Furinno",
+      "price": "£20.71",
+      "categories": [
+        "corner shelves for small rooms"
+      ],
+      "niches": [
+        "corner_shelves"
+      ],
+      "description": "Furinno TURN-N-TUBE Corner Shelf, 3-Tier Corner Bookshelf, Display Storage Shelves with Open Shelves, Classic Tubes",
+      "keywords": [
+        "furinno",
+        "furinno turn-n-tube corner shelf"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "songmics-home-3-tier-corner-shelf-toolle-hbh7",
+      "asin": "B0FB8GHBH7",
+      "name": "SONGMICS HOME 3-Tier Corner Shelf Toolless Assembly",
+      "brand": "SONGMICS",
+      "price": "£14.44",
+      "categories": [
+        "corner shelves for small rooms"
+      ],
+      "niches": [
+        "corner_shelves"
+      ],
+      "description": "SONGMICS HOME 3-Tier Corner Shelf Toolless Assembly, 38.3 x 27 x 70.6 cm",
+      "keywords": [
+        "songmics",
+        "songmics home 3-tier corner shelf toolless assembly"
+      ],
+      "role": "Best budget"
+    },
+    {
+      "id": "furinno-pasir-3-tier-corner-bookcase-l5dw",
+      "asin": "B0B1Z3L5DW",
+      "name": "Furinno PASIR 3-Tier Corner Bookcase",
+      "brand": "Furinno",
+      "price": "£28.99",
+      "categories": [
+        "corner shelves for small rooms"
+      ],
+      "niches": [
+        "corner_shelves"
+      ],
+      "description": "Furinno PASIR 3-Tier Corner Bookcase, Open Shelves Book Shelf, White",
+      "keywords": [
+        "furinno",
+        "furinno pasir 3-tier corner bookcase"
+      ],
+      "role": "Best upgrade"
+    },
+    {
+      "id": "morphy-richards-accents-3-5l-sear-stew-s-5t9c",
+      "asin": "B0FGDN5T9C",
+      "name": "Morphy Richards Accents 3.5L Sear & Stew Slow Cooker",
+      "brand": "Morphy",
+      "price": "£33.59",
+      "categories": [
+        "mini slow cookers and rice cookers"
+      ],
+      "niches": [
+        "slow_cookers"
+      ],
+      "description": "Morphy Richards Accents 3.5L Sear &amp; Stew Slow Cooker, Shatter Resistant Non Stick Aluminium Pot, Single Pot Cooking",
+      "keywords": [
+        "morphy",
+        "morphy richards accents 3.5l sear & stew slow cooker"
+      ],
+      "role": "Best overall"
+    },
+    {
+      "id": "crock-pot-slow-cooker-94l8",
       "asin": "B08FB994L8",
-      "name": "Crock-Pot 1.8L Small Slow Cooker",
+      "name": "Crock-Pot Slow Cooker",
       "brand": "Crock-Pot",
       "price": "£12.99",
       "categories": [
         "mini slow cookers and rice cookers"
       ],
       "niches": [
-        "space_saving_kitchen"
+        "slow_cookers"
       ],
-      "description": "1.8-litre slow cooker with removable easy-clean ceramic bowl and 3 heat settings, serves 1-2 people",
+      "description": "Crock-Pot Slow Cooker, Removable Easy-Clean Ceramic Bowl, 1.8 L Small Slow Cooker (Serves 1-2 People), Energy Efficie",
       "keywords": [
-        "Crock-Pot",
-        "slow cooker",
-        "mini slow cooker",
-        "1.8L slow cooker"
+        "crock-pot",
+        "crock-pot slow cooker"
       ],
-      "image": "https://m.media-amazon.com/images/I/41-40FfAmkL.jpg"
+      "role": "Best budget"
     },
     {
-      "id": "morphy-richards-1.5l-slow-cooker",
-      "asin": "B088TV623J",
-      "name": "Morphy Richards 1.5L Slow Cooker",
-      "brand": "Morphy Richards",
-      "price": "£28.00",
-      "categories": [
-        "mini slow cookers and rice cookers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "1.5-litre ceramic-pot slow cooker with 3 heat settings, compact enough for a small kitchen counter",
-      "keywords": [
-        "Morphy Richards",
-        "slow cooker",
-        "1.5L slow cooker"
-      ],
-      "image": "https://m.media-amazon.com/images/I/51JtGr-NRPL.jpg"
-    },
-    {
-      "id": "tower-1l-rice-cooker",
-      "asin": "B0H4HH9HJV",
-      "name": "Tower 1L Electric Rice Cooker",
+      "id": "tower-sear-stew-3-5l-slow-cooker-with-al-2srp",
+      "asin": "B0H7RS2SRP",
+      "name": "Tower Sear & Stew 3.5L Slow Cooker with Aluminium",
       "brand": "Tower",
-      "price": "£21.99",
-      "categories": [
-        "mini slow cookers and rice cookers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "1-litre rice cooker with non-stick aluminium pot and keep-warm function, ideal for 2-4 portions",
-      "keywords": [
-        "Tower rice cooker",
-        "rice cooker",
-        "1L rice cooker"
-      ],
-      "image": "https://m.media-amazon.com/images/I/81C4kwk7fxL.jpg"
-    },
-    {
-      "id": "airlonv-led-desk-lamp",
-      "asin": "B0C4JTPPYY",
-      "name": "Airlonv LED Desk Lamp",
-      "brand": "Airlonv",
-      "price": "£14.99",
-      "categories": [
-        "compact desk lamps"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Eye-caring LED desk lamp with stepless dimming, adjustable flexible gooseneck, USB powered clamp design",
-      "keywords": [
-        "Airlonv",
-        "desk lamp",
-        "LED lamp",
-        "clip lamp"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/415a2-2URFL._AC_SX679_.jpg"
-    },
-    {
-      "id": "kinlo-magnetic-knife-rack",
-      "asin": "B086J15D7R",
-      "name": "Kinlo 41cm Magnetic Knife Holder",
-      "brand": "Kinlo",
-      "price": "£14.99",
-      "categories": [
-        "magnetic knife racks for small kitchens"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "41cm stainless steel magnetic knife strip with 3M adhesive backing, no drilling required, holds knives securely",
-      "keywords": [
-        "magnetic knife rack",
-        "magnetic knife holder",
-        "kinlo",
-        "wall mounted knife rack"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41+cBi1TDIL._AC_SX679_.jpg"
-    },
-    {
-      "id": "amazon-basics-vacuum-bags",
-      "asin": "B07RSCPH4N",
-      "name": "Amazon Basics Vacuum Compression Storage Bags",
-      "brand": "Amazon Basics",
-      "price": "£8.99",
-      "categories": [
-        "vacuum storage bags for bedding"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "5-pack large vacuum compression bags with airtight valve and hand pump, heavy-duty double-zip seals, saves 80% space",
-      "keywords": [
-        "vacuum storage bags",
-        "Amazon Basics vacuum bags",
-        "compression bags",
-        "space saver bags"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/4156rSlxa-L._AC_SX679_.jpg"
-    },
-    {
-      "id": "vivo-keyboard-tray",
-      "asin": "B0BLT7PW8S",
-      "name": "VIVO Large Under Desk Keyboard and Mouse Tray",
-      "brand": "VIVO",
-      "price": "£47.99",
-      "categories": [
-        "under desk keyboard trays"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "68x28cm ergonomic keyboard tray with swinging height adjustment, 12 settings, clamp-on design for small desks",
-      "keywords": [
-        "VIVO keyboard tray",
-        "under desk keyboard tray",
-        "VIVO MOUNT-KB08S",
-        "keyboard drawer"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71mQfNw-u5L._AC_SX679_.jpg"
-    },
-    {
-      "id": "cable-management-tray-pack",
-      "asin": "B07Q5W52DT",
-      "name": "2 Pack Cable Management Tray 40cm Under Desk Cord Organizer",
-      "brand": "Generic",
-      "price": "£14.99",
-      "categories": [
-        "cable management for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "40cm under-desk cable management tray with cord clips, keeps cables tidy and off floor for small workspace",
-      "keywords": [
-        "cable management tray",
-        "under desk cable organizer",
-        "cord management",
-        "cable tidy"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51CzgQJKbDL._AC_SX679_.jpg"
-    },
-    {
-      "id": "neatify-cable-management-box",
-      "asin": "B07W7XTQJF",
-      "name": "Neatify Cable Management Box Large",
-      "brand": "Neatify",
-      "price": "£19.99",
-      "categories": [
-        "cable management for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Large cable management box with lid, hides power strips and adapters, keeps small desk clutter-free",
-      "keywords": [
-        "Neatify",
-        "cable management box",
-        "cable box",
-        "cord organizer"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41vQzDJE9+L._AC_SX679_.jpg"
-    },
-    {
-      "id": "velcro-cable-ties",
-      "asin": "B0BZM2WF38",
-      "name": "VELCRO Brand Cable Ties 15-Pack Reusable",
-      "brand": "VELCRO",
-      "price": "£6.99",
-      "categories": [
-        "cable management for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Reusable fabric cable ties, 8-inch length, perfect for bundling desk cables and keeping small spaces tidy",
-      "keywords": [
-        "VELCRO cable ties",
-        "cable ties",
-        "reusable cable straps",
-        "cable organizer"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31eoI+Yh7lL._AC_SX679_.jpg"
-    },
-    {
-      "id": "joseph-collapsible-measuring-cups",
-      "asin": "B0C1J8N5F9",
-      "name": "Joseph Joseph Collapsible Measuring Cups Set of 4",
-      "brand": "Joseph Joseph",
-      "price": "£12.99",
-      "categories": [
-        "collapsible kitchen gadgets"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Space-saving collapsible measuring cups, flat-stacking design, nested storage with colour-coded sizes",
-      "keywords": [
-        "Joseph Joseph",
-        "collapsible measuring cups",
-        "nested measuring cups",
-        "stackable cups"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41M7EG5mXlL._AC_SX679_.jpg"
-    },
-    {
-      "id": "joseph-collapsible-colander",
-      "asin": "B08CV4H3RC",
-      "name": "Joseph Joseph Collapsible Colander",
-      "brand": "Joseph Joseph",
-      "price": "£16.99",
-      "categories": [
-        "collapsible kitchen gadgets",
-        "stackable kitchen containers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Collapsible silicone colander with rigid frame, folds flat for storage, heat-resistant up to 210°C",
-      "keywords": [
-        "Joseph Joseph colander",
-        "collapsible colander",
-        "foldable colander",
-        "silicone colander"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41x8M7HqT3L._AC_SX679_.jpg"
-    },
-    {
-      "id": "collapsible-silicone-containers",
-      "asin": "B09WGRLLSF",
-      "name": "Collapsible Silicone Food Storage Containers 5-Pack",
-      "brand": "Generic",
-      "price": "£14.99",
-      "categories": [
-        "collapsible kitchen gadgets",
-        "stackable kitchen containers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "5-pack collapsible silicone food containers with lids, microwave/freezer/dishwasher safe, saves 80% space when folded",
-      "keywords": [
-        "collapsible containers",
-        "silicone food storage",
-        "foldable containers",
-        "space saving containers"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71LPVBDq6cL._AC_SX679_.jpg"
-    },
-    {
-      "id": "decuwat-over-sink-cutting-board",
-      "asin": "B0FX3BJ5FP",
-      "name": "Decuwat Expandable Over Sink Cutting Board",
-      "brand": "Decuwat",
-      "price": "£36.99",
-      "categories": [
-        "over the sink cutting boards"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Expandable bamboo cutting board for over sink, 24-34 inch adjustable, with juice groove and non-slip design",
-      "keywords": [
-        "over sink cutting board",
-        "expandable cutting board",
-        "bamboo cutting board",
-        "sink cover board"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71GcnDfDCL._AC_SX679_.jpg"
-    },
-    {
-      "id": "closet-hanging-organizer",
-      "asin": "B075RGK6TC",
-      "name": "Simple Houseware Hanging Closet Organizer",
-      "brand": "Simple Houseware",
-      "price": "£15.99",
-      "categories": [
-        "closet organizers for small closets"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Hanging closet organizer with 8 shelves, heavy-duty fabric, fits standard closets, perfect for small apartments",
-      "keywords": [
-        "hanging closet organizer",
-        "closet shelves",
-        "Simple Houseware closet",
-        "hanging shelves"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41MyB4US0sL._AC_SX679_.jpg"
-    },
-    {
-      "id": "amazon-basics-hanging-organizer",
-      "asin": "B088NJ5W1P",
-      "name": "Amazon Basics Hanging Closet Organizer with 10 Shelves",
-      "brand": "Amazon Basics",
-      "price": "£13.99",
-      "categories": [
-        "closet organizers for small closets"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "10-shelf hanging closet organizer, sturdy fabric design for small closets, easy to install with durable hooks",
-      "keywords": [
-        "Amazon Basics closet organizer",
-        "hanging closet shelves",
-        "closet storage organizer"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41nBKJAKaOL._AC_SX679_.jpg"
-    },
-    {
-      "id": "amazon-basics-floating-shelves",
-      "asin": "B07GVK3D18",
-      "name": "Amazon Basics Floating Shelves Set of 2",
-      "brand": "Amazon Basics",
-      "price": "£13.99",
-      "categories": [
-        "wall mounted shelves for apartments"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Set of 2 floating wall shelves, 45cm each, black finish, holds up to 10kg, ideal for small apartment storage",
-      "keywords": [
-        "Amazon Basics floating shelves",
-        "wall shelves",
-        "floating shelf",
-        "small wall shelf"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51MhG8aT8uL._AC_SX679_.jpg"
-    },
-    {
-      "id": "vasage-corner-shelf",
-      "asin": "B08CV8T983",
-      "name": "VASAGLE Corner Shelf 5-Tier",
-      "brand": "VASAGLE",
-      "price": "£42.99",
-      "categories": [
-        "corner shelves for small rooms"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "5-tier corner shelf unit, industrial style with metal frame and wood boards, space-saving design for small rooms",
-      "keywords": [
-        "VASAGLE corner shelf",
-        "corner bookshelf",
-        "corner storage shelf",
-        "tall corner shelf"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81bw3RcN0aL._AC_SX679_.jpg"
-    },
-    {
-      "id": "tribesigns-corner-shelf",
-      "asin": "B0B8NL23Z9",
-      "name": "Tribesigns 67 inch Tall Corner Shelf",
-      "brand": "Tribesigns",
-      "price": "£55.99",
-      "categories": [
-        "corner shelves for small rooms"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "67-inch tall corner shelf bookcase with 6 tiers, rustic brown, narrow footprint perfect for small apartments",
-      "keywords": [
-        "Tribesigns corner shelf",
-        "tall corner shelf",
-        "corner bookcase",
-        "narrow shelf unit"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71mRf3aTHXL._AC_SX679_.jpg"
-    },
-    {
-      "id": "sistema-stackable-containers",
-      "asin": "B08QF1GFG8",
-      "name": "Sistema Klip It Plus Stackable Container Set",
-      "brand": "Sistema",
-      "price": "£12.99",
-      "categories": [
-        "stackable kitchen containers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "BPA-free stackable food storage containers with clip-lock lids, microwave/dishwasher safe, space-saving rectangular design",
-      "keywords": [
-        "Sistema",
-        "stackable containers",
-        "food storage",
-        "Klip It"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41S6KqW2a1L._AC_SX679_.jpg"
-    },
-    {
-      "id": "sistema-plastic-stackable",
-      "asin": "B07YK2FYDD",
-      "name": "Sistema 2-Piece Stackable Lunch Box Set",
-      "brand": "Sistema",
-      "price": "£8.99",
-      "categories": [
-        "stackable kitchen containers"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Set of 2 leak-proof stackable lunch containers with Easy-Clasp lids, perfect for meal prep in small kitchens",
-      "keywords": [
-        "Sistema lunch box",
-        "stackable lunch",
-        "meal prep containers",
-        "BPA free containers"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51FoXRczuPL._AC_SX679_.jpg"
-    },
-    {
-      "id": "taotronics-led-desk-lamp",
-      "asin": "B08CXLN26X",
-      "name": "TaoTronics LED Desk Lamp with Clamp",
-      "brand": "TaoTronics",
-      "price": "£24.99",
-      "categories": [
-        "compact desk lamps"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "LED desk lamp with clamp base, stepless dimming, adjustable gooseneck, 5 lighting modes, space-saving design",
-      "keywords": [
-        "TaoTronics desk lamp",
-        "LED desk lamp",
-        "clamp lamp",
-        "desk lamp with clamp"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41X1pnWYqBL._AC_SX679_.jpg"
-    },
-    {
-      "id": "huanuo-monitor-arm",
-      "asin": "B0B5G8NZL4",
-      "name": "HUANUO Single Monitor Arm",
-      "brand": "HUANUO",
-      "price": "£25.99",
-      "categories": [
-        "monitor arms for small desks"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Gas spring single monitor arm for 13-32 inch screens, C-clamp and grommet mount, frees up small desk space",
-      "keywords": [
-        "HUANUO monitor arm",
-        "single monitor arm",
-        "gas spring monitor arm",
-        "monitor mount"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41rVDMrlz0L._AC_SX679_.jpg"
-    },
-    {
-      "id": "enpuan-magnetic-knife-holder",
-      "asin": "B07Y29WPJ8",
-      "name": "Enpuan 40cm Magnetic Knife Strip",
-      "brand": "Enpuan",
-      "price": "£9.99",
-      "categories": [
-        "magnetic knife racks for small kitchens"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "40cm magnetic knife strip, self-adhesive mounting, no drilling needed, holds up to 6 knives, space-saving wall storage",
-      "keywords": [
-        "Enpuan knife strip",
-        "magnetic knife holder",
-        "wall mounted knife rack",
-        "magnetic knife bar"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41cBi1TDIL._AC_SX679_.jpg"
-    },
-    {
-      "id": "songmics-hanging-closet-organiser",
-      "asin": "B07PTY6B4C",
-      "name": "SONGMICS Hanging Wardrobe Storage Organiser 5-Tier",
-      "brand": "SONGMICS",
-      "price": "£24.99",
-      "categories": [
-        "closet organizers for small closets"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "5-tier hanging wardrobe organiser with bamboo inserts, metal hooks, no assembly needed, folds flat, holds 10kg total",
-      "keywords": [
-        "SONGMICS hanging organizer",
-        "hanging wardrobe storage",
-        "closet organiser",
-        "RYCH06G"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81i38wMfTYS._AC_SX679_.jpg"
-    },
-    {
-      "id": "ul54-10-pack-over-door-hooks",
-      "asin": "B0B2FQM8ZW",
-      "name": "UL54 Over Door Hooks 10-Pack",
-      "brand": "UL54",
-      "price": "£8.99",
-      "categories": [
-        "over the door organizers"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "10-pack over door hooks with rust-proof stainless steel design, no-drill installation, holds coats, bags, towels for small spaces",
-      "keywords": [
-        "over door hooks",
-        "UL54",
-        "door hooks",
-        "no drill hooks"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51H+Pz2U8zL._AC_SX679_.jpg"
-    },
-    {
-      "id": "wishacc-shoe-rack-cabinet",
-      "asin": "B09N71MH6S",
-      "name": "Wishacc Shoe Rack Cabinet 2-Tier Foldable",
-      "brand": "Wishacc",
       "price": "£34.99",
       "categories": [
-        "storage ottomans and benches",
-        "closet organizers for small closets"
+        "mini slow cookers and rice cookers"
       ],
       "niches": [
-        "apartment_organization"
+        "slow_cookers"
       ],
-      "description": "2-tier foldable shoe rack cabinet with tempered glass top, can also serve as entryway bench or nightstand, space-saving for small flats",
+      "description": "Tower Sear &amp; Stew 3.5L Slow Cooker with Aluminium Hob-Safe Pot, One Pot Cooking, Non-Stick &amp; Dishwasher Safe",
       "keywords": [
-        "Wishacc shoe rack",
-        "foldable shoe cabinet",
-        "entryway bench",
-        "small space shoe storage"
+        "tower",
+        "tower sear & stew 3.5l slow cooker with aluminium"
       ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/715fJKhMpmL._AC_SX679_.jpg"
-    },
-    {
-      "id": "bontec-desk-converter",
-      "asin": "B08PV7XY8M",
-      "name": "BONTEC Standing Desk Converter 32 inch",
-      "brand": "BONTEC",
-      "price": "£139.99",
-      "categories": [
-        "standing desk converters under $200"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "32-inch dual-tier height-adjustable standing desk converter with gas spring lift, fits dual monitors, 15kg capacity",
-      "keywords": [
-        "BONTEC",
-        "standing desk converter",
-        "desk riser",
-        "sit stand converter"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71wDgQcJ3JL._AC_SX679_.jpg"
-    },
-    {
-      "id": "cosori-47l-air-fryer",
-      "asin": "B0936FGLQS",
-      "name": "COSORI Air Fryer 4.7L with 130+ Recipes",
-      "brand": "COSORI",
-      "price": "£89.99",
-      "categories": [
-        "compact air fryers for small kitchens"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "4.7-litre compact air fryer with 9-in-1 functions, digital display, 130+ recipe book, up to 4 portions, energy-saving",
-      "keywords": [
-        "COSORI",
-        "air fryer",
-        "compact air fryer",
-        "COSORI 4.7L"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71KGn1G5RgL._AC_SX679_.jpg"
-    },
-    {
-      "id": "songmics-wall-shelves-set-3",
-      "asin": "B07ZRJZVHN",
-      "name": "SONGMICS Metal Wall Shelves Set of 3",
-      "brand": "SONGMICS",
-      "price": "£16.99",
-      "categories": [
-        "wall mounted shelves for apartments"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Set of 3 industrial style floating wall shelves, black metal, quick mounting, each holds up to 8kg, space-saving",
-      "keywords": [
-        "SONGMICS",
-        "wall shelves",
-        "floating shelves",
-        "metal shelves set of 3"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81+YQK7C4nL._AC_SX679_.jpg"
-    },
-    {
-      "id": "bamboo-over-sink-board",
-      "asin": "B0BN5ZS7G7",
-      "name": "Bamboo Expandable Over Sink Cutting Board",
-      "brand": "Generic",
-      "price": "£36.99",
-      "categories": [
-        "over the sink cutting boards"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Expandable bamboo cutting board for over sink, 24-33 inch adjustable, with juice groove and non-slip grips, extends counter space",
-      "keywords": [
-        "bamboo cutting board",
-        "over sink cutting board",
-        "expandable cutting board",
-        "sink chopping board"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81WQVifN2hL._AC_SX679_.jpg"
-    },
-    {
-      "id": "vivo-keyboard-tray-kb03b",
-      "asin": "B01M2319VR",
-      "name": "VIVO Adjustable Keyboard and Mouse Platform Tray",
-      "brand": "VIVO",
-      "price": "£44.99",
-      "categories": [
-        "under desk keyboard trays"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "25x10 inch adjustable under-desk keyboard tray with mouse platform, clamp-on design, height adjustable, MOUNT-KB03B",
-      "keywords": [
-        "VIVO keyboard tray",
-        "under desk keyboard tray",
-        "VIVO MOUNT-KB03B",
-        "keyboard platform"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/61nHzJ4S5xL._AC_SX679_.jpg"
-    },
-    {
-      "id": "kingrack-dish-drainer",
-      "asin": "B09TW1VSDK",
-      "name": "Kingrack Expandable Small Dish Drainer",
-      "brand": "Kingrack",
-      "price": "£15.99",
-      "categories": [
-        "small dish drainers for small kitchens"
-      ],
-      "niches": [
-        "space_saving_kitchen"
-      ],
-      "description": "Expandable stainless steel dish drying rack with removable cutlery holder, compact draining board for small kitchen counters",
-      "keywords": [
-        "Kingrack",
-        "dish drainer",
-        "small dish rack",
-        "expandable dish rack"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71pxFrVlTWL._AC_SX679_.jpg"
-    },
-    {
-      "id": "lepro-led-desk-lamp",
-      "asin": "B0962NL1TM",
-      "name": "Lepro LED Desk Lamp with USB Charging",
-      "brand": "Lepro",
-      "price": "£19.99",
-      "categories": [
-        "compact desk lamps"
-      ],
-      "niches": [
-        "budget_home_office"
-      ],
-      "description": "Compact LED desk lamp with USB charging port, 5 brightness levels, 5 colour modes, foldable gooseneck design for small desks",
-      "keywords": [
-        "Lepro",
-        "desk lamp",
-        "LED desk lamp",
-        "compact desk lamp",
-        "USB desk lamp"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51WKZWm4-LL._AC_SX679_.jpg"
-    },
-    {
-      "id": "spacesaver-vacuum-bags-jumbo",
-      "asin": "B07Q6S5C5X",
-      "name": "SpaceSaver Jumbo Vacuum Storage Bags 6-Pack",
-      "brand": "SpaceSaver",
-      "price": "£12.99",
-      "categories": [
-        "vacuum storage bags for bedding"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "6-pack jumbo vacuum storage bags (100x80cm) with hand pump, double zip seal, reusable, saves 80% space for duvets and bedding",
-      "keywords": [
-        "SpaceSaver",
-        "vacuum bags",
-        "jumbo storage bags",
-        "space saver bags",
-        "compression bags"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81pS6H63qQL._AC_SX679_.jpg"
-    },
-    {
-      "id": "brilliantjo-hanging-organizer",
-      "asin": "B09J6H7TYR",
-      "name": "BrilliantJo Hanging Closet Organiser 5-Shelf",
-      "brand": "BrilliantJo",
-      "price": "£18.99",
-      "categories": [
-        "closet organizers for small closets"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "5-shelf hanging wardrobe organiser with 6 side pockets, heavy-duty fabric, fits standard rails, easy no-tool installation",
-      "keywords": [
-        "BrilliantJo",
-        "hanging closet organizer",
-        "wardrobe organiser",
-        "closet shelves"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71oKSQNJz5L._AC_SX679_.jpg"
-    },
-    {
-      "id": "songmics-wall-shelves-white",
-      "asin": "B075CT3ZT8",
-      "name": "SONGMICS Floating Shelf Set of 3 White",
-      "brand": "SONGMICS",
-      "price": "£19.99",
-      "categories": [
-        "wall mounted shelves for apartments"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "Set of 3 white floating wall shelves in 30/35/40cm sizes, each holds up to 10kg, MDF with mounting hardware included",
-      "keywords": [
-        "SONGMICS",
-        "floating shelves white",
-        "wall mounted shelves",
-        "decorative shelves"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71OxRcBxRHL._AC_SX679_.jpg"
-    },
-    {
-      "id": "songmics-corner-shelf-5tier",
-      "asin": "B07J9Q6BWL",
-      "name": "SONGMICS 5-Tier Corner Shelf Unit",
-      "brand": "SONGMICS",
-      "price": "£39.99",
-      "categories": [
-        "corner shelves for small rooms"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "5-tier corner shelf unit with metal frame and engineered wood boards, narrow footprint fits tight corners, holds up to 15kg total",
-      "keywords": [
-        "SONGMICS",
-        "corner shelf",
-        "corner bookshelf",
-        "5-tier shelf"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81bw3RcN0aL._AC_SX679_.jpg"
-    },
-    {
-      "id": "underbed-storage-2pack-tahavice",
-      "asin": "B0CM663ZHK",
-      "name": "TAHAVICE Underbed Storage Boxes 3-Pack with Lids",
-      "brand": "TAHAVICE",
-      "price": "£23.99",
-      "categories": [
-        "under bed storage solutions"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "3-pack low profile underbed storage boxes with lids, dust-proof, foldable design, perfect for storing off-season clothes and bedding",
-      "keywords": [
-        "TAHAVICE",
-        "underbed storage",
-        "storage boxes with lids",
-        "underbed containers"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81T0M+V0jUL._AC_SX679_.jpg"
-    },
-    {
-      "id": "home-edit-over-door-rack",
-      "asin": "B0G2LGXSCH",
-      "name": "Home Edit Over Door Shoe Organiser 24-Pocket",
-      "brand": "Home Edit",
-      "price": "£22.99",
-      "categories": [
-        "over the door organizers"
-      ],
-      "niches": [
-        "apartment_organization"
-      ],
-      "description": "24-pocket over door hanging storage organiser, heavy-duty fabric, fits standard doors, ideal for shoes, pantry items, toiletries",
-      "keywords": [
-        "over door organizer",
-        "shoe organiser",
-        "24 pocket",
-        "door storage",
-        "hanging storage"
-      ],
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71mHbJs4PxL._AC_SX679_.jpg"
+      "role": "Best upgrade"
     }
   ]
 }

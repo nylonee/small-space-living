@@ -391,6 +391,46 @@ Then immediately follow with the article content. Do not include any preamble or
             'products': products
         }
     
+
+    # ---- Amazon availability gate -------------------------------------
+    def _amazon_available(self, asin: str) -> bool:
+        """True only if amazon.co.uk currently shows a buy box for this ASIN.
+
+        Checked via the mobile product page (the desktop buy box is lazy-loaded),
+        cached for 12 hours in articles/.availability.json. Failure is treated as
+        unavailable: better a missing pick than a dead affiliate link.
+        """
+        import gzip, json as _json, time, urllib.request
+        cache_path = self.articles_dir / '.availability.json'
+        try:
+            cache = _json.load(open(cache_path))
+        except Exception:
+            cache = {}
+        hit = cache.get(asin)
+        if hit and time.time() - hit.get('checked', 0) < 43200:
+            return hit['ok']
+        ua = ('Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) '
+              'AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1')
+        ok = False
+        try:
+            req = urllib.request.Request(f'https://www.amazon.co.uk/gp/aw/d/{asin}',
+                                         headers={'User-Agent': ua, 'Accept-Language': 'en-GB,en;q=0.9',
+                                                  'Accept-Encoding': 'gzip', 'Accept': 'text/html'})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                raw = gzip.decompress(r.read()) if r.headers.get('Content-Encoding') == 'gzip' else r.read()
+            body = raw.decode('utf-8', 'ignore')
+            body = re.sub(r'<script.*?</script>', ' ', body, flags=re.S | re.I).lower()
+            text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', body))
+            ok = 'in stock' in text and ('add to basket' in text or 'add to cart' in text)
+        except Exception:
+            ok = False
+        cache[asin] = {'ok': ok, 'checked': time.time()}
+        try:
+            _json.dump(cache, open(cache_path, 'w'))
+        except Exception:
+            pass
+        return ok
+
     def _inject_affiliate_products(self, html_content, category, niche_key):
         """Post-process HTML: turn product mentions into affiliate links + add product cards"""
         cfg = self.config
@@ -436,6 +476,9 @@ Then immediately follow with the article content. Do not include any preamble or
             if p['asin'] not in seen:
                 seen.add(p['asin'])
                 unique_products.append(p)
+
+        # Hard gate: never publish a product Amazon cannot currently sell.
+        unique_products = [p for p in unique_products if self._amazon_available(p['asin'])]
         
         # Turn product name/brand mentions into affiliate links
         # Strategy: match only brand names + specific product names (not generic terms)
